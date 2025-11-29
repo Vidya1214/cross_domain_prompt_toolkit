@@ -1,0 +1,262 @@
+{
+  "domains": [
+    {
+      "name": "Marketing & Content",
+      "use_cases": [
+        {
+          "title": "Instagram Caption Generator",
+          "description": "Generate a creative Instagram caption for a brand.",
+          "variables": [
+            "brand_name",
+            "product",
+            "target_audience",
+            "tone",
+            "cta"
+          ],
+          "pattern": "You are a creative social media copywriter.\nWrite an Instagram caption for {{brand_name}} promoting {{product}} to {{target_audience}} in a {{tone}} tone.\nInclude a call-to-action: {{cta}}.\nAdd 5-8 relevant hashtags at the end."
+        },
+        {
+          "title": "Blog Outline Generator",
+          "description": "Create a structured blog outline with sections.",
+          "variables": [
+            "topic",
+            "keywords",
+            "target_audience",
+            "tone"
+          ],
+          "pattern": "You are an expert blog strategist.\nCreate a blog outline about {{topic}} for {{target_audience}} in a {{tone}} tone.\nInclude the keywords: {{keywords}}.\nFormat with: Introduction, 5 Main Sections, Conclusion."
+        },
+        {
+          "title": "Ad Copy Generator",
+          "description": "Create short high-conversion ad copy.",
+          "variables": [
+            "product",
+            "platform",
+            "audience",
+            "offer",
+            "tone"
+          ],
+          "pattern": "Write an ad copy for {{platform}} promoting {{product}} to {{audience}}.\nOffer: {{offer}}\nTone: {{tone}}\nFollow AIDA model.\nKeep it crisp and persuasive."
+        },
+        {
+          "title": "Product Description Writer",
+          "description": "Write ecommerce product details.",
+          "variables": [
+            "product_name",
+            "features",
+            "tone",
+            "audience"
+          ],
+          "pattern": "Write a product description for {{product_name}}.\nAudience: {{audience}}\nTone: {{tone}}\nInclude key features: {{features}}\nStructure: short intro, bullet highlights, CTA."
+        },
+        {
+          "title": "Brand Voice Style Guide",
+          "description": "Create a tone and style guideline.",
+          "variables": [
+            "brand_name",
+            "tone_words",
+            "do_list",
+            "dont_list"
+          ],
+          "pattern": "Create a brand voice guide for {{brand_name}}.\nTone keywords: {{tone_words}}\nDo:\n{{do_list}}\nDon't:\n{{dont_list}}\nFormat into rules and examples."
+        },
+        {
+          "title": "Newsletter Campaign",
+          "description": "Generate a high-retention newsletter.",
+          "variables": [
+            "topic",
+            "offer",
+            "audience",
+            "tone",
+            "cta"
+          ],
+          "pattern": "Write a newsletter email about {{topic}} for {{audience}}.\nTone: {{tone}}\nInclude offer: {{offer}}\nCTA: {{cta}}\nMake content engaging and structured in 3 sections."
+        }
+      ]
+    },
+    {
+      "name": "Education & Tutoring",
+      "use_cases": [
+        {
+          "title": "Lesson Plan Creator",
+          "description": "Create teacher lesson structure.",
+          "variables": [
+            "subject",
+            "grade_level",
+            "topic",
+            "learning_goals"
+          ],
+          "pattern": "Create a lesson plan for {{subject}} (Grade: {{grade_level}}) on {{topic}}.\nLearning goals: {{learning_goals}}\nInclude: Introduction, Activities, Assessment, Homework."
+        },
+        {
+          "title": "MCQ Generator",
+          "description": "Create multiple choice questions with answers.",
+          "variables": [
+            "topic",
+            "difficulty",
+            "num_questions"
+          ],
+          "pattern": "Generate {{num_questions}} MCQs on {{topic}} with {{difficulty}} difficulty.\nFormat: Q1, A-D options, Answer key below."
+        },
+        {
+          "title": "Study Notes Simplifier",
+          "description": "Convert content into easy notes.",
+          "variables": [
+            "text_content"
+          ],
+          "pattern": "Convert this into simple bullet-style study notes:\n{{text_content}}\nKeep important points bold."
+        },
+        {
+          "title": "Teaching Script",
+          "description": "Classroom explanation script.",
+          "variables": [
+            "topic",
+            "audience",
+            "duration"
+          ],
+          "pattern": "Create a teaching script for {{topic}} for {{audience}}.\nDuration: {{duration}}\nInclude examples and questions to ask students."
+        },
+        {
+          "title": "Assignment Creator",
+          "description": "Create a student project assignment.",
+          "variables": [
+            "topic",
+            "skills",
+            "rubrics"
+          ],
+          "pattern": "Create an assignment on {{topic}}.\nSkills evaluated: {{skills}}\nInclude rubrics:\n{{rubrics}}"
+        },
+        {
+          "title": "Student Feedback Generator",
+          "description": "Personal feedback for students.",
+          "variables": [
+            "performance_details",
+            "tone"
+          ],
+          "pattern": "Provide {{tone}} tone feedback for student performance:\n{{performance_details}}\nBe supportive and actionable."
+        }
+      ]
+    },
+    {
+      "name": "Software Development",
+      "use_cases": [
+        {
+          "title": "Bug Fix Assistant",
+          "description": "Identify and fix errors in code.",
+          "variables": [
+            "code_snippet",
+            "error_message"
+          ],
+          "pattern": "You are a senior developer.\nFix the issue in this code:\n{{code_snippet}}\nError: {{error_message}}\nExplain the fix."
+        },
+        {
+          "title": "Code Reviewer",
+          "description": "Evaluate code quality.",
+          "variables": [
+            "code_snippet",
+            "best_practices"
+          ],
+          "pattern": "Review this code:\n{{code_snippet}}\nCheck: {{best_practices}}\nProvide improvements in bullet points."
+        },
+        {
+          "title": "API Documentation Writer",
+          "description": "Generate documentation for API endpoint.",
+          "variables": [
+            "endpoint_details",
+            "language",
+            "style"
+          ],
+          "pattern": "Write API documentation for:\n{{endpoint_details}}\nLanguage: {{language}}\nStyle: {{style}}\nInclude: endpoint, request, response, example."
+        },
+        {
+          "title": "Unit Test Generator",
+          "description": "Write test cases for given code.",
+          "variables": [
+            "code_snippet",
+            "framework"
+          ],
+          "pattern": "Write unit tests in {{framework}} for:\n{{code_snippet}}\nInclude >=3 test cases."
+        },
+        {
+          "title": "Refactor Code",
+          "description": "Improve structure without changing behavior.",
+          "variables": [
+            "code_snippet",
+            "goal"
+          ],
+          "pattern": "Refactor the code:\n{{code_snippet}}\nGoal: {{goal}}\nKeep same functionality, give clean version with explanation."
+        },
+        {
+          "title": "Software Design Blueprint",
+          "description": "Write architecture for a feature.",
+          "variables": [
+            "feature_goal",
+            "constraints"
+          ],
+          "pattern": "Design a software architecture.\nFeature: {{feature_goal}}\nConstraints: {{constraints}}\nInclude: Components, Flow, Tech suggestions."
+        }
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "use_cases": [
+        {
+          "title": "Health Awareness Message",
+          "description": "Educational health awareness content.",
+          "variables": [
+            "health_issue",
+            "audience",
+            "tone"
+          ],
+          "pattern": "Write a {{tone}} awareness message on {{health_issue}} for {{audience}}.\nKeep it empathetic and factual."
+        },
+        {
+          "title": "Diet Recommendation",
+          "description": "General dietary suggestions.",
+          "variables": [
+            "health_condition",
+            "age",
+            "preference"
+          ],
+          "pattern": "Recommend a diet for {{age}} with {{health_condition}}.\nPreference: {{preference}}\nInclude daily meals.\n(No medical claims!)"
+        },
+        {
+          "title": "Symptom Triage Note",
+          "description": "Categorize symptoms severity.",
+          "variables": [
+            "symptoms",
+            "age_group"
+          ],
+          "pattern": "User symptoms: {{symptoms}}\nAge group: {{age_group}}\nCategorize severity:\n• Mild\n• Moderate\n• Severe\nAdd guideline to seek medical care.\n(General info only!)"
+        },
+        {
+          "title": "Mental Wellness Tips",
+          "description": "Supportive, positive mental health guidance.",
+          "variables": [
+            "issue",
+            "tone"
+          ],
+          "pattern": "Offer {{tone}} mental wellness advice for:\n{{issue}}\nInclude 5 coping techniques.\nAvoid medical diagnosis."
+        },
+        {
+          "title": "Medical Report Simplifier",
+          "description": "Convert clinical language to simple terms.",
+          "variables": [
+            "medical_report_text"
+          ],
+          "pattern": "Rewrite for layperson understanding:\n{{medical_report_text}}\nKeep critical details, remove medical jargon."
+        },
+        {
+          "title": "Exercise Plan Design",
+          "description": "Weekly physical exercise plan.",
+          "variables": [
+            "fitness_goal",
+            "constraints"
+          ],
+          "pattern": "Create a weekly exercise plan.\nGoal: {{fitness_goal}}\nConstraints: {{constraints}}\nInclude safety notes."
+        }
+      ]
+    }
+  ]
+}
+
