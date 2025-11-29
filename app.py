@@ -61,9 +61,21 @@ st.markdown(
 
 @st.cache_resource
 def get_openai_client() -> OpenAI | None:
-    api_key = os.getenv("OPENAI_API_KEY")
+    # Try Streamlit secrets first (for Streamlit Cloud), then environment variable
+    api_key = None
+    try:
+        # Check Streamlit secrets (for Streamlit Cloud deployment)
+        if "OPENAI_API_KEY" in st.secrets:
+            api_key = st.secrets["OPENAI_API_KEY"]
+    except:
+        pass
+    
+    # Fallback to environment variable (for local development)
     if not api_key:
-        st.error("⚠️ OPENAI_API_KEY not found in environment (expected in .env).")
+        api_key = os.getenv("OPENAI_API_KEY")
+    
+    if not api_key:
+        st.error("⚠️ OPENAI_API_KEY not found. Please set it in Streamlit Secrets (Cloud) or .env file (local).")
         return None
     return OpenAI(api_key=api_key)
 
